@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Emberfall Accord — turn-based tactics</title>
+<style>
+  html, body { margin: 0; padding: 0; background: #101a2a; min-height: 100vh; }
+  body { display: flex; align-items: center; justify-content: center; }
+  #game { display: block; width: min(1280px, 100vw); height: auto; aspect-ratio: 1280 / 480;
+          box-shadow: 0 18px 60px rgba(0,0,0,0.55); }
+</style>
+</head>
+<body>
+<canvas id="game" width="1280" height="480"></canvas>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
